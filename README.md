@@ -70,6 +70,55 @@ python main.py
 
 ---
 
+Sure! To run your script directly with Python, you typically need to activate your virtual environment first, if you're using one. This ensures that all dependencies are installed and available. I'll update the **Option 2** section to include the steps for activating your virtual environment.
+
+Here's the updated section:
+
+---
+
+### Option 2: Running Directly with Python
+
+If you prefer to run the script directly without using `uv`, follow these steps:
+
+#### Step 1: Activate the Virtual Environment
+
+1. **For Windows**:
+   If you're using `venv` or another virtual environment manager, activate your virtual environment using the following command:
+
+   ```bash
+   .\venv\Scripts\activate
+   ```
+
+   If you named your virtual environment something other than `venv`, replace `venv` with the actual name of your environment.
+
+2. **For macOS/Linux**:
+   On macOS or Linux, activate the virtual environment with:
+
+   ```bash
+   source venv/bin/activate
+   ```
+
+   Again, if your virtual environment has a different name, replace `venv` with your environment's name.
+
+#### Step 2: Install Dependencies (if not done already)
+
+Once the virtual environment is activated, install the required dependencies by running:
+
+```bash
+pip install qrcode[pil]
+```
+
+#### Step 3: Run the Script
+
+With the virtual environment activated and dependencies installed, you can run the Python script:
+
+```bash
+python main.py
+```
+
+---
+
+
 ## How to Use
 
 1. **Launch the Application**: Once the application is running, you will be prompted to input the following:
