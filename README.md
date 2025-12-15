@@ -62,22 +62,6 @@ cd qrcodegenerator-python
 
 ### Option 2: Running Directly with Python
 
-If you prefer to run the script directly without using `uv`, you can execute the Python file using the following command:
-
-```bash
-python main.py
-```
-
----
-
-Sure! To run your script directly with Python, you typically need to activate your virtual environment first, if you're using one. This ensures that all dependencies are installed and available. I'll update the **Option 2** section to include the steps for activating your virtual environment.
-
-Here's the updated section:
-
----
-
-### Option 2: Running Directly with Python
-
 If you prefer to run the script directly without using `uv`, follow these steps:
 
 #### Step 1: Activate the Virtual Environment
